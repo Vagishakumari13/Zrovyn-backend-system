@@ -1,0 +1,19 @@
+INFO 2026-04-07 07:24:41,787 autoreload 25008 9016 Watching for file changes with StatReloader
+INFO 2026-04-07 07:31:15,570 autoreload 25968 20284 Watching for file changes with StatReloader
+INFO 2026-04-07 07:38:08,536 autoreload 25968 20284 C:\Users\vagis\Downloads\Zrovyn-main\Zrovyn_Assessment\finance_backend\settings.py changed, reloading.
+INFO 2026-04-07 07:38:10,062 autoreload 20592 10632 Watching for file changes with StatReloader
+INFO 2026-04-07 07:41:23,345 autoreload 14468 14516 Watching for file changes with StatReloader
+INFO 2026-04-07 07:43:41,089 autoreload 20592 10632 C:\Users\vagis\Downloads\Zrovyn-main\Zrovyn_Assessment\finance_records\apps.py changed, reloading.
+INFO 2026-04-07 07:43:41,521 autoreload 14468 14516 C:\Users\vagis\Downloads\Zrovyn-main\Zrovyn_Assessment\finance_records\apps.py changed, reloading.
+INFO 2026-04-07 07:43:43,119 autoreload 26072 17068 Watching for file changes with StatReloader
+INFO 2026-04-07 07:43:43,320 autoreload 20540 25016 Watching for file changes with StatReloader
+INFO 2026-04-07 08:27:33,926 autoreload 2428 5976 Watching for file changes with StatReloader
+INFO 2026-04-07 16:24:29,291 autoreload 16928 12084 Watching for file changes with StatReloader
+INFO 2026-04-07 16:30:26,031 autoreload 16928 12084 C:\Users\vagis\Downloads\Zrovyn-main\Zrovyn_Assessment\finance_records\admin.py changed, reloading.
+INFO 2026-04-07 16:30:27,184 autoreload 11460 9040 Watching for file changes with StatReloader
+INFO 2026-04-07 16:33:06,043 autoreload 11460 9040 C:\Users\vagis\Downloads\Zrovyn-main\Zrovyn_Assessment\finance_records\models.py changed, reloading.
+INFO 2026-04-07 16:33:07,300 autoreload 12840 19280 Watching for file changes with StatReloader
+INFO 2026-04-07 16:42:13,563 autoreload 9936 20788 Watching for file changes with StatReloader
+INFO 2026-04-07 16:48:08,376 autoreload 9936 20788 C:\Users\vagis\Downloads\Zrovyn-main\Zrovyn_Assessment\finance_records\models.py changed, reloading.
+INFO 2026-04-07 16:48:09,594 autoreload 19624 8064 Watching for file changes with StatReloader
+INFO 2026-04-07 17:03:20,558 autoreload 6436 15592 Watching for file changes with StatReloader
